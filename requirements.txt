@@ -1,0 +1,6 @@
+flask
+transformers
+spacy
+nltk
+dash
+streamlit
